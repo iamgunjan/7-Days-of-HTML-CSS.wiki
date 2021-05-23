@@ -159,32 +159,13 @@ User location can be presented in two ways: Geodetic and Civic.
 
 ## **HTML Attributes:**
 
-• href attribute specifies the link in <a> tag.
-• src attribute specifies the location or link of the image in `<img>` tag.
-• height attribute is used to adjust the height.
-• width attribute is used to adjust the width.
-• alt attribute is known as alternate text and is used in `<img>` tag when due to some error or low network connection the actual image is not able to load then the content in alt attribute is shown.
-• style attribute is used to add style to an element such as color, font, size, etc.
-• lang attribute declares the language(first 2 characters)-country(next 2 characters) of the web page.
-• title attribute defines some extra information about the element.
-• placeholder attribute lets us add default text to our input so users know what to type.
-• target 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
+* href attribute specifies the link in <a> tag.
+* src attribute specifies the location or link of the image in `<img>` tag.
+* height attribute is used to adjust the height.
+* width attribute is used to adjust the width.
+* alt attribute is known as alternate text and is used in `<img>` tag when due to some error or low network connection the actual image is not able to load then the content in alt attribute is shown.
+* style attribute is used to add style to an element such as color, font, size, etc.
+* lang attribute declares the language(first 2 characters)-country(next 2 characters) of the web page.
+* title attribute defines some extra information about the element.
+* placeholder attribute lets us add default text to our input so users know what to type.
+* target 
